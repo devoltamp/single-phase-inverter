@@ -1,14 +1,15 @@
-> [!NOTE]
-> Click on the images to view them in full resolution.
+## 1φ Inverter
+a single-phase DC-to-AC power inverter design capable of generating AC output voltages up to 600 V. this repo. provides complete hardware schematics, modulation implementations (square wave and SPWM), a bill of materials, and simulation references.
 
-#### SPWM generation
-![SPWM](https://github.com/user-attachments/assets/7a84e3f0-9c1d-4f52-a16e-54786ebf0153)
+#### schematics
+<img width="1600" height="745" alt="WhatsApp Image 2026-10-29 at 10 01 56 PM" src="https://github.com/user-attachments/assets/533c1d94-d1db-4cb3-add1-b2f83000db4e" />
 
-#### circuit implementation
-![Circuit Implementation](https://github.com/user-attachments/assets/5569814b-33c0-4ece-995e-706c6c9e158d)
+#### 3d -- view of pcb
+<img width="1400" height="840" alt="WhatsApp Image 2026-10-29 at 10 03 39 PM" src="https://github.com/user-attachments/assets/64594fb9-ef88-4678-8de2-a050a305235a" />
 
-#### additional
-[View Additional Project Image](https://github.com/user-attachments/assets/3dfe6765-0608-4ea1-a7e6-09f013bc383d)
+
+#### actual -- output
+<img width="690" height="480" alt="WhatsApp Image 2026-10-29 at 10 03 14 PM" src="https://github.com/user-attachments/assets/25621507-6461-40a1-af60-32db22e70916" />
 
 ---
 ### ref.
