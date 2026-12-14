@@ -1,12 +1,15 @@
-[https://github.com/sunnyiisc/Single-Phase-Inverter-12VDC-to-240VAC-50Hz](https://github.com/sunnyiisc/Single-Phase-Inverter-12VDC-to-240VAC-50Hz) 
--- a huge thanks to this dude!  
+> [!NOTE]
+> Click on the images to view them in full resolution.
+
+#### SPWM generation
+![SPWM](https://github.com/user-attachments/assets/7a84e3f0-9c1d-4f52-a16e-54786ebf0153)
+
+#### circuit implementation
+![Circuit Implementation](https://github.com/user-attachments/assets/5569814b-33c0-4ece-995e-706c6c9e158d)
+
+#### additional
+[View Additional Project Image](https://github.com/user-attachments/assets/3dfe6765-0608-4ea1-a7e6-09f013bc383d)
 
 ---
-<!-- - <a href="https://github.com/user-attachments/assets/0ff65525-b211-4417-b515-1229c8c8692c">detailed version</a> -->
-> [!NOTE]
-> click the image to view it clearly
-<img width="3082" height="2026" alt="with driver" src="https://github.com/user-attachments/assets/0ff65525-b211-4417-b515-1229c8c8692c" />
-
-
-https://github.com/user-attachments/assets/3dfe6765-0608-4ea1-a7e6-09f013bc383d
-
+### ref.
+https://github.com/sunnyiisc/Single-Phase-Inverter-12VDC-to-240VAC-50Hz -- [@sunnyiisc](https://github.com/sunnyiisc)
